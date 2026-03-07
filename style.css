@@ -1,0 +1,56 @@
+body{
+  font-family: Arial, sans-serif;
+  background: linear-gradient(#ffd89b,#19547b);
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  margin:0;
+  color:white;
+}
+
+.container{
+  text-align:center;
+  max-width:500px;
+  padding:20px;
+}
+h1{
+  font-size:clamp(28px,6vw,40px);
+}
+
+#yesBtn{
+  background:#4CAF50;
+  color:white;
+}
+
+#noBtn{
+  background:#ff4d4d;
+  color:white;
+}
+
+.hidden{
+  display:none;
+}
+
+.message{
+  margin-top:20px;
+  font-style:italic;
+}
+.buttons{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.buttons button{
+  padding:14px 26px;
+  margin:10px;
+  font-size:18px;
+  border:none;
+  border-radius:12px;
+  cursor:pointer;
+  min-width:120px;
+}
+button{
+  transition: all 0.3s ease;
+}
